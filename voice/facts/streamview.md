@@ -7,6 +7,7 @@
 - **Fact (want, in his words):** *"My goal was to understand if I could use it on a serverless setup with event bridge"*.
 - **Fact (EventCatalog):** The post is for *"promoting my love of event catalog tooling and now stream view from the same company"*. He has also published [Deploy Event Catalog on Azure Static Web Apps](https://hungovercoders.com/blog/2024-12-13-deploy-event-catalog-on-azure-static-web-apps) (2024-12-13), so "I deployed EventCatalog to Azure Static Web Apps in 2024" is on the record.
 - **Fact (the ask):** *"Can we convert learn.streamview into a more hungovercoded branded tutorial. Then let's make a blog post on it"*.
+- **Fact (contributing, later the same day):** Asked whether streamview could take an EventBridge adapter, he said: *"Wondering if should try to contribute"*, then asked for an issue to be drafted and for this to be *"part of conclusion for blog too and next steps"*. No issue has been opened. Do not say one has.
 - **Fact (first use):** not given. It is not known whether he has run the demo on his own machine.
 - **Fact (honest moment):** not given.
 - **Fact (verdict):** not given.
