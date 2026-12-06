@@ -8,6 +8,7 @@
 - **Fact (EventCatalog):** The post is for *"promoting my love of event catalog tooling and now stream view from the same company"*. He has also published [Deploy Event Catalog on Azure Static Web Apps](https://hungovercoders.com/blog/2024-12-13-deploy-event-catalog-on-azure-static-web-apps) (2024-12-13), so "I deployed EventCatalog to Azure Static Web Apps in 2024" is on the record.
 - **Fact (the ask):** *"Can we convert learn.streamview into a more hungovercoded branded tutorial. Then let's make a blog post on it"*.
 - **Fact (contributing, later the same day):** Asked whether streamview could take an EventBridge adapter, he said: *"Wondering if should try to contribute"*, then asked for an issue to be drafted and for this to be *"part of conclusion for blog too and next steps"*. No issue has been opened. Do not say one has.
+- **Fact (bus per domain, 2026-12-05 and 06):** He asked *"How does stream view handle multiple topics or buses while maintaining one view"*, then said: *"An implementation I've used is a bus per domain so id want to know if that's possible"*. After the run he asked for the post to carry it: *"they were things I wanted to know"*. So "I have used a bus per domain" is on the record. Where, when and how many buses are not.
 - **Fact (first use):** not given. It is not known whether he has run the demo on his own machine.
 - **Fact (honest moment):** not given.
 - **Fact (verdict):** not given.
@@ -20,6 +21,7 @@
   - The catch-all pattern `{"source":[{"prefix":""}]}` delivers on emulator 1.0.1046: 6 of 6 events. The first README said empty-prefix patterns never deliver; that was not reproduced and was removed.
   - Raw EventBridge envelopes work with no mapping (`--correlation-field detail.orderId --icon eventbridge`): 6 accepted, 0 rejected, lanes named in lower case. The drift check then sees only the envelope's top level, so a change inside `detail` is not flagged.
   - Envelope `time` has no fraction of a second on the emulator, so trace steps are whole seconds.
+  - The prototype adapter (`adapters/eventbridge`, Node.js) read three buses (orders, payments, shipping) into one streamview on the emulator: 24 received, 24 stored, 0 rejected, each bus its own `channel`, one order traced across all three with millisecond times. Checked from the adapter's output and `/api/stats`, not from the rendered page. One account and one Region only.
   - Nothing was run against a real AWS account, and the Docker route for the emulator (macOS and Windows) was not run in the sandbox.
 - **Never claim:**
   - That he ran the demo, saw the page, clicked an event or hit a problem. Nothing says he did.
