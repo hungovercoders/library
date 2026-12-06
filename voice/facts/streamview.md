@@ -12,7 +12,7 @@
 - **Fact (first use):** not given. It is not known whether he has run the demo on his own machine.
 - **Fact (honest moment, 2026-12-06):** the queue reservation in the verdict below is his honest moment. He said so: *"I thought I'd given honest feedback with queue etc"*. Nothing about a moment during the build is given.
 - **Fact (verdict, 2026-12-06):** *"Id use it as is even though my preference would be for not have to deploy a queue. I happen to be using event bridge at the moment because it's low maintenance and cheap, so streamview having to deploy a queue is a small price!"* So "I'd use it as is", "I'd rather not deploy a queue" and "I am using EventBridge at the moment because it is low maintenance and cheap" are on the record. Where he uses EventBridge is not.
-- **Fact (would do differently):** not given.
+- **Fact (would do differently, 2026-12-06):** *"The queue preference covers what I'd do differently"*. So the post's queue line stands for this beat. Do not add a separate one.
 - **Fact (day context, 2026-12-06):** *"I was at the mercy of a two night out hangover but my day was brightened up by the release of a new tool by event catalog"*. And then: *"The two days hangover was from a work Christmas do and a mates get together following day. At the Christmas do id been described as a cartoon drunk and a light bulb thief over slack. Luckily that was the worst of the missing memories that were filled in."* No names, no employer and no further detail of either night are given: add none.
 - **Fact (who did what):** Claude Code wrote the scripts, the tutorial and the post, and ran everything in its own sandbox against AWS Emulator 1.0.1046 with streamview 0.1.12. The captures in the post and the repo are from that run: 40 orders for the recording, and a later batch for the still of the drifted Clwb Tropica order (`total` of `"114.00"`, a trace of 3 events over 3.0 s). The first version of the repo was also made by Claude Code, in an earlier session the same day.
 - **What the run showed (tool facts, safe to state impersonally):**
@@ -34,4 +34,4 @@
   - *"stream view from the same company"*
   - *"understand if I could use it on a serverless setup with event bridge"*
 - **Permissions:** use anywhere within streamview and EventCatalog content.
-- **Source:** Claude Code session, 2026-12-05 (his message). Would-do-differently still to be given.
+- **Source:** Claude Code session, 2026-12-05 (his message).
