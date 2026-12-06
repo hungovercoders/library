@@ -51,4 +51,6 @@ When citing a fact, prose review skills use: *"per voice/facts/`<slug>`.md → `
 
 `harlequin.md` — facts for part three of the DuckDB series (`learn.harlequin`), from his own messages and screenshots in the 2026-11-20 to 21 build session.
 
+`streamview.md` — facts for the streamview and EventBridge tutorial (`learn.streamview`), from his message in the 2026-12-05 build session. Verdict and honest moment are still to be given.
+
 (Other topic files will arrive as `/hc-datagriff-interview` is run for them.)
