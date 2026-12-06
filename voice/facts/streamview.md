@@ -10,7 +10,7 @@
 - **Fact (contributing, later the same day):** Asked whether streamview could take an EventBridge adapter, he said: *"Wondering if should try to contribute"*, then asked for an issue to be drafted and for this to be *"part of conclusion for blog too and next steps"*. No issue has been opened. Do not say one has.
 - **Fact (bus per domain, 2026-12-05 and 06):** He asked *"How does stream view handle multiple topics or buses while maintaining one view"*, then said: *"An implementation I've used is a bus per domain so id want to know if that's possible"*. After the run he asked for the post to carry it: *"they were things I wanted to know"*. So "I have used a bus per domain" is on the record. Where, when and how many buses are not.
 - **Fact (first use):** not given. It is not known whether he has run the demo on his own machine.
-- **Fact (honest moment):** not given.
+- **Fact (honest moment, 2026-12-06):** the queue reservation in the verdict below is his honest moment. He said so: *"I thought I'd given honest feedback with queue etc"*. Nothing about a moment during the build is given.
 - **Fact (verdict, 2026-12-06):** *"Id use it as is even though my preference would be for not have to deploy a queue. I happen to be using event bridge at the moment because it's low maintenance and cheap, so streamview having to deploy a queue is a small price!"* So "I'd use it as is", "I'd rather not deploy a queue" and "I am using EventBridge at the moment because it is low maintenance and cheap" are on the record. Where he uses EventBridge is not.
 - **Fact (would do differently):** not given.
 - **Fact (day context, 2026-12-06):** *"I was at the mercy of a two night out hangover but my day was brightened up by the release of a new tool by event catalog"*. And then: *"The two days hangover was from a work Christmas do and a mates get together following day. At the Christmas do id been described as a cartoon drunk and a light bulb thief over slack. Luckily that was the worst of the missing memories that were filled in."* No names, no employer and no further detail of either night are given: add none.
@@ -34,4 +34,4 @@
   - *"stream view from the same company"*
   - *"understand if I could use it on a serverless setup with event bridge"*
 - **Permissions:** use anywhere within streamview and EventCatalog content.
-- **Source:** Claude Code session, 2026-12-05 (his message). Honest moment and would-do-differently still to be given.
+- **Source:** Claude Code session, 2026-12-05 (his message). Would-do-differently still to be given.
