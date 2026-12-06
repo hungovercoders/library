@@ -11,9 +11,9 @@
 - **Fact (bus per domain, 2026-12-05 and 06):** He asked *"How does stream view handle multiple topics or buses while maintaining one view"*, then said: *"An implementation I've used is a bus per domain so id want to know if that's possible"*. After the run he asked for the post to carry it: *"they were things I wanted to know"*. So "I have used a bus per domain" is on the record. Where, when and how many buses are not.
 - **Fact (first use):** not given. It is not known whether he has run the demo on his own machine.
 - **Fact (honest moment):** not given.
-- **Fact (verdict):** not given.
+- **Fact (verdict, 2026-12-06):** *"Id use it as is even though my preference would be for not have to deploy a queue. I happen to be using event bridge at the moment because it's low maintenance and cheap, so streamview having to deploy a queue is a small price!"* So "I'd use it as is", "I'd rather not deploy a queue" and "I am using EventBridge at the moment because it is low maintenance and cheap" are on the record. Where he uses EventBridge is not.
 - **Fact (would do differently):** not given.
-- **Fact (day context):** not given.
+- **Fact (day context, 2026-12-06):** *"I was at the mercy of a two night out hangover but my day was brightened up by the release of a new tool by event catalog"*.
 - **Fact (who did what):** Claude Code wrote the scripts, the tutorial and the post, and ran everything in its own sandbox against AWS Emulator 1.0.1046 with streamview 0.1.12. The captures in the post and the repo are from that run: 40 orders for the recording, and a later batch for the still of the drifted Clwb Tropica order (`total` of `"114.00"`, a trace of 3 events over 3.0 s). The first version of the repo was also made by Claude Code, in an earlier session the same day.
 - **What the run showed (tool facts, safe to state impersonally):**
   - streamview's own limits page says there are no adapters for SNS, SQS or EventBridge, and that it shows their icons for that `broker` value.
@@ -26,7 +26,7 @@
 - **Never claim:**
   - That he ran the demo, saw the page, clicked an event or hit a problem. Nothing says he did.
   - Any feeling about streamview beyond the stated love of the EventCatalog tooling.
-  - A verdict in his voice ("I'd use this in production", "I'll be reaching for this"). The post states what the run showed and leaves the judgement until he gives it.
+  - A verdict beyond the one he gave on 2026-12-06 ("I'd use this in production", "I'll be reaching for this").
   - That it works on real AWS. Not tried.
   - How long he has used EventCatalog, or where, beyond the 2024 post.
 - **Allowed framings:** (verbatim from the session)
@@ -34,4 +34,4 @@
   - *"stream view from the same company"*
   - *"understand if I could use it on a serverless setup with event bridge"*
 - **Permissions:** use anywhere within streamview and EventCatalog content.
-- **Source:** Claude Code session, 2026-12-05 (his message). Verdict, honest moment, would-do-differently and day context still to be given.
+- **Source:** Claude Code session, 2026-12-05 (his message). Honest moment and would-do-differently still to be given.
