@@ -21,7 +21,7 @@
   - The catch-all pattern `{"source":[{"prefix":""}]}` delivers on emulator 1.0.1046: 6 of 6 events. The first README said empty-prefix patterns never deliver; that was not reproduced and was removed.
   - Raw EventBridge envelopes work with no mapping (`--correlation-field detail.orderId --icon eventbridge`): 6 accepted, 0 rejected, lanes named in lower case. The drift check then sees only the envelope's top level, so a change inside `detail` is not flagged.
   - Envelope `time` has no fraction of a second on the emulator, so trace steps are whole seconds.
-  - The prototype adapter (`adapters/eventbridge`, Node.js) read three buses (orders, payments, shipping) into one streamview on the emulator: 24 received, 24 stored, 0 rejected, each bus its own `channel`, one order traced across all three with millisecond times. Checked from the adapter's output and `/api/stats`, not from the rendered page. One account and one Region only.
+  - The prototype adapter (`adapters/eventbridge`, Node.js) read three buses (orders, payments, shipping) into one streamview on the emulator: each bus its own `channel`, one order traced across all three with millisecond times. Run twice: 8 orders (24 received, 24 stored, 0 rejected) on 2026-12-05, and 12 orders (36, 36, 0) on 2026-12-06 for the capture `three-buses-one-trace.png`, where the panel reads "EventBridge bus · orders" and the trace is 3 events over 2.1 s. One account and one Region only.
   - Nothing was run against a real AWS account, and the Docker route for the emulator (macOS and Windows) was not run in the sandbox.
 - **Never claim:**
   - That he ran the demo, saw the page, clicked an event or hit a problem. Nothing says he did.
