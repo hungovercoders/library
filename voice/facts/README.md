@@ -53,4 +53,6 @@ When citing a fact, prose review skills use: *"per voice/facts/`<slug>`.md → `
 
 `streamview.md` — facts for the streamview and EventBridge tutorial (`learn.streamview`), from his message in the 2026-12-05 build session. Verdict and honest moment are still to be given.
 
+`apic.md` — facts from the 2026-12-21 interview for the apic launch post: Harlequin as the inspiration, CLI and agent first, and the cold on the day he wrote it.
+
 (Other topic files will arrive as `/hc-datagriff-interview` is run for them.)
