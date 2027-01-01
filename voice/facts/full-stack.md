@@ -8,6 +8,7 @@
 - **Fact (the stance, about the post itself):** *"This is knowingly click bait with a hint of truth. It may not be we defined it wrong, but asking the question isn't searching for the foundation skills we should want now."* (Typed quickly; read as "asking the question is searching for the foundation skills we should want now".)
 - **Fact (the UI):** *"People are going to likely make multiple completely personal experiences now with super tailored UX, but the behaviour and outcomes are the key thing to solve once"*
 - **Fact (the day, 2027-01-01):** *"I climbed Garth mountain in the snow so it was damn cold listening to Boris cherny on lex Friedman"*. The post says "properly cold" because of the no swearing rule, and links the episode's transcript (Lex Fridman Podcast 507).
+- **Fact (sysspec, 2027-01-01):** *"I want to mention sysspec somewhere in the post, which will get a future dedicated post, about business entire specifications can be made on-line like crochet patterns and handed to agents to build"*
 - **Fact (earlier, 2026-11-15):** *"a true full stack API which for me includes events and data contracts"*, from `software-factory-unit.md`.
 - **Never claim:**
   - What set the post off. He has not said, and he did not say the podcast or the walk gave him the idea.
