@@ -13,6 +13,7 @@
 - **Fact (the day, how to write it):** *"The what I'm doing today context is a bit forced. I want to make it real but natural"*
 - **Fact (MCP, 2027-01-01):** *"Should we mention anything about McP experience that is important now and also uses API?"* Claude drafted the MCP paragraph and he said *"Yes"* to adding it. He has not said whether he has built an MCP server.
 - **Fact (feature files, 2027-01-01):** *"whilst I agree with all the contract points, the feature files describing behaviour should be important too"*
+- **Fact (the opening, feature files, 2027-01-01):** he answered *"Yes"* to this line, drafted by Claude, going into the opening: "The skill is in the behaviour and the integration points: the feature files, and the API, event and data contracts."
 - **Fact (sysspec, 2027-01-01):** *"I want to mention sysspec somewhere in the post, which will get a future dedicated post, about business entire specifications can be made on-line like crochet patterns and handed to agents to build"*
 - **Fact (earlier, 2026-11-15):** *"a true full stack API which for me includes events and data contracts"*, from `software-factory-unit.md`.
 - **Never claim:**
