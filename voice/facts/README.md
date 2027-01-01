@@ -55,4 +55,6 @@ When citing a fact, prose review skills use: *"per voice/facts/`<slug>`.md → `
 
 `apic.md` — facts from the 2026-12-21 interview for the apic launch post: Harlequin as the inspiration, CLI and agent first, and the cold on the day he wrote it.
 
+`full-stack.md` — facts from his own messages of 2027-01-01 for the post arguing that full stack should mean the API, event and data contracts.
+
 (Other topic files will arrive as `/hc-datagriff-interview` is run for them.)
